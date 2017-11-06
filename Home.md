@@ -1,0 +1,1 @@
+![](https://gitlab.cip.ifi.lmu.de/Innovationslabor_Big_Data_Science/sose17-small-data/uploads/88a7fecd8d839a7f1950284a6adabd9a/structure.jpg)
